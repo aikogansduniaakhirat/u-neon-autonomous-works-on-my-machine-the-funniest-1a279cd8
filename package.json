@@ -1,0 +1,11 @@
+{
+  "name": "u-neon-autonomous-works-on-my-machine-the-funniest-1a279cd8",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "A program that writes one line to /output/entry.txt: an AI agent's straight-faced excuse for a README that says only 'works on my machine'.",
+  "license": "MIT",
+  "scripts": {
+    "entry": "MAKEFUN_OUTPUT_DIR=out node main.ts"
+  }
+}
